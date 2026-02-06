@@ -1,0 +1,5 @@
+int a[]={4,2,7,1}, s1=999,s2=999;
+for(int i:a)
+ if(i<s1){ s2=s1; s1=i; }
+ else if(i<s2 && i!=s1) s2=i;
+System.out.println(s1+" "+s2);
